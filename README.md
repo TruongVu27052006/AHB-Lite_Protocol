@@ -17,10 +17,10 @@ Detailed technical specifications, micro-architectural diagrams, and simulation 
 
 # PROJECT AMBA 3 AHB-LITE
 
-* Top_AHB module block
+* AHB_TOP module block
 
-<!-- Drag and drop your Top_AHB block diagram image into the line below to replace the link -->
-<img width="976" alt="Top_AHB Block Diagram" src="PASTE_YOUR_IMAGE_LINK_HERE" />
+<!-- Drag and drop your AHB_TOP block diagram image into the line below to replace the link -->
+<img width="976" alt="AHB_TOP Block Diagram" src="PASTE_YOUR_IMAGE_LINK_HERE" />
 
 ---
 
@@ -28,7 +28,7 @@ I/O Signal List by Module
 
 ## Table of Contents
 
-* [Top_AHB](#top_ahb)
+* [AHB_TOP](#ahb_top)
 * [Manager](#manager)
 * [Address_Decoder](#address_decoder)
 * [MUX](#mux)
@@ -36,9 +36,9 @@ I/O Signal List by Module
 
 ---
 
-### Top_AHB
+### AHB_TOP
 
-File: `Top_AHB.sv`
+File: `AHB_TOP.sv`
 
 | Signal | Direction | Type/Width | Description |
 | :--- | :--- | :--- | :--- |
