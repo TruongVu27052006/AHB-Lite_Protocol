@@ -121,11 +121,11 @@ File: `Address_Decoder.sv`
 
 | Signal | Direction | Type/Width | Description |
 | :--- | :--- | :--- | :--- |
-| HADDR | input | logic [31:0] | 32-bit AHB address (decodes upper 16 bits `[31:16]`) |
-| HSEL_1 | output | logic | Subordinate 1 select (`0x0000_0000`–`0x0000_FFFF`) |
-| HSEL_2 | output | logic | Subordinate 2 select (`0x0001_0000`–`0x0001_FFFF`) |
-| HSEL_3 | output | logic | Subordinate 3 select (`0x0002_0000`–`0x0002_FFFF`) |
-| HSEL_DEF | output | logic | Default Subordinate select (`0x0003_0000`–`0xFFFF_FFFF`) |
+| HADDR | input | logic [31:0] | 32-bit AHB address (decodes upper 16 bits [31:16]) |
+| HSEL_1 | output | logic | Subordinate 1 select (0x0000_0000 – 0x0000_FFFF) |
+| HSEL_2 | output | logic | Subordinate 2 select (0x0001_0000 – 0x0001_FFFF) |
+| HSEL_3 | output | logic | Subordinate 3 select (0x0002_0000 – 0x0002_FFFF) |
+| HSEL_DEF | output | logic | Default Subordinate select (0x0003_0000 – 0xFFFF_FFFF) |
 | mux_sel | output | logic [1:0] | Encoded 2-bit select for Response MUX |
 
 <br>
