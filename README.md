@@ -137,7 +137,7 @@ File: `MUX.sv`
 | Signal | Direction | Type/Width | Description |
 | :--- | :--- | :--- | :--- |
 | HCLK | input | logic | System clock |
-| HRESETn | input | logic | Active-low reset (initializes select to `2'b11`) |
+| HRESETn | input | logic | Active-low reset (initializes select to 2'b11) |
 | mux_sel | input | logic [1:0] | Address-phase select from Address_Decoder |
 | HRDATA_1 | input | logic [31:0] | Read data from Subordinate 1 |
 | HRDATA_2 | input | logic [31:0] | Read data from Subordinate 2 |
@@ -164,11 +164,11 @@ File: `Sub_Def.sv`
 | Signal | Direction | Type/Width | Description |
 | :--- | :--- | :--- | :--- |
 | HCLK | input | logic | System clock |
-| HRESETn | input | logic | Active-low reset (resets Moore FSM to `OKAY`) |
+| HRESETn | input | logic | Active-low reset (resets Moore FSM to OKAY) |
 | HSEL_DEF | input | logic | Default Subordinate select from Address_Decoder |
-| HTRANS | input | logic [1:0] | Transfer type (uses `HTRANS[1]` to detect valid access) |
+| HTRANS | input | logic [1:0] | Transfer type (uses HTRANS[1] to detect valid access) |
 | HREADYIN | input | logic | Global HREADY feedback input |
-| HREADYOUT_DEF | output | logic | Ready output (`0` in `ERR1`, `1` in `OKAY`/`ERR2`) |
-| HRESP_DEF | output | logic | Response output (`0` in `OKAY`, `1` in `ERR1`/`ERR2`) |
-| HRDATA_DEF | output | logic [31:0] | Read data output (tied to `32'd0`) |
+| HREADYOUT_DEF | output | logic | Ready output (0 in ERR1, 1 in OKAY/ERR2) |
+| HRESP_DEF | output | logic | Response output (0 in OKAY, 1 in ERR1/ERR2) |
+| HRDATA_DEF | output | logic [31:0] | Read data output (tied to 32'd0) |
 
