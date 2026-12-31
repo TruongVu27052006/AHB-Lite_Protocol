@@ -20,7 +20,8 @@ Detailed technical specifications, micro-architectural diagrams, and simulation 
 * AHB_TOP module block
 
 <!-- Drag and drop your AHB_TOP block diagram image into the line below to replace the link -->
-<img width="976" alt="AHB_TOP Block Diagram" src="PASTE_YOUR_IMAGE_LINK_HERE" />
+<img width="1436" height="806" alt="Screenshot 2026-12-31 150441" src="https://github.com/user-attachments/assets/92d85bc3-4872-4f23-9c95-5b87ebea983f" />
+
 
 ---
 
