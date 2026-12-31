@@ -1,0 +1,306 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R1
+R0
+R1
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 dC:/Users/Legion/AppData/Local/quartus
+T_opt1
+!i145 1
+!i144 0
+!s110 1798681911
+V`h7F[_[i7Q;LlMo<3;DEa3
+04 10 4 work TB_Manager fast 0
+=1-e0e25888b314-6b35b536-147-3ec4
+R1
+Z3 !s12f OEM100
+Z4 !s12b OEM100
+!s124 OEM10U2 
+Z5 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+Z6 tCvgOpt 0 defaultOptions 1107585188
+n@_opt1
+Z7 OL;O;2025.2;82
+vAddress_Decoder
+2D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Address_Decoder.sv
+Z8 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z9 !s110 1798027457
+!i10b 1
+!s100 >_G<Cz1_k]25[:Wd@Q__Z0
+IRBJXPeF5B77:kf@zF2YO43
+S1
+Z10 dD:/Vi_Mach/PROJECT/AHB-Protocol/rtl
+w1797909291
+8D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Address_Decoder.sv
+FD:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Address_Decoder.sv
+!i122 50
+L0 1 60
+Z11 VDg1SIo80bB@j0V0VzS_@n1
+Z12 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z13 !s108 1798027456.000000
+!s107 D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Address_Decoder.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Address_Decoder.sv|
+!i113 0
+Z14 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z15 tCvgOpt 0 defaultOptions 1085333592
+n@address_@decoder
+vahb_manager
+2D:\Vi_Mach\PROJECT\AHB-Protocol\rtl\Manager.sv
+R8
+!s110 1798005295
+!i10b 1
+!s100 ^PS1a3C@RNF5W:KZd3nMU3
+IW?cNAJl=ObeJNzc]RmGiA1
+S1
+R10
+w1797819903
+8D:\Vi_Mach\PROJECT\AHB-Protocol\rtl\Manager.sv
+FD:\Vi_Mach\PROJECT\AHB-Protocol\rtl\Manager.sv
+!i122 25
+Z16 L0 1 488
+R11
+R12
+r1
+!s85 0
+31
+!s108 1798005295.000000
+!s107 D:\\Vi_Mach\\PROJECT\\AHB-Protocol\\rtl\\Manager.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:\Vi_Mach\PROJECT\AHB-Protocol\rtl\Manager.sv|
+!i113 0
+R14
+R15
+vahb_sub_bfm
+Z17 2D:\Vi_Mach\PROJECT\AHB-Protocol\rtl\AHB_TOP_TB.sv
+R8
+R9
+!i10b 1
+!s100 a30UFNj<iT3ZigMcaoDeD0
+IOeW_IHLHRi7Koe0Kn[L0U2
+S1
+R10
+Z18 w1798027443
+Z19 8D:\Vi_Mach\PROJECT\AHB-Protocol\rtl\AHB_TOP_TB.sv
+Z20 FD:\Vi_Mach\PROJECT\AHB-Protocol\rtl\AHB_TOP_TB.sv
+!i122 54
+L0 6 102
+R11
+R12
+r1
+!s85 0
+31
+Z21 !s108 1798027457.000000
+Z22 !s107 D:\\Vi_Mach\\PROJECT\\AHB-Protocol\\rtl\\AHB_TOP_TB.sv|
+Z23 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:\Vi_Mach\PROJECT\AHB-Protocol\rtl\AHB_TOP_TB.sv|
+!i113 0
+R14
+R15
+vAHB_TOP
+2D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB_TOP.sv
+R8
+R9
+!i10b 1
+!s100 ld]g[J^HVhW6WL4>zR]OC1
+IlNoI4]ZSN9iR5]dAVFN=d0
+S1
+R10
+w1798005673
+8D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB_TOP.sv
+FD:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB_TOP.sv
+!i122 53
+Z24 L0 1 183
+R11
+R12
+r1
+!s85 0
+31
+R21
+!s107 D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB_TOP.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB_TOP.sv|
+!i113 0
+R14
+R15
+n@a@h@b_@t@o@p
+vManager
+2D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Manager.sv
+R8
+!s110 1798027456
+!i10b 1
+!s100 ezAYglW_3Y@7>DBbDjUGU2
+IQSe833SghCIFRP]cnnb5[0
+S1
+R10
+w1798005324
+8D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Manager.sv
+FD:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Manager.sv
+!i122 49
+R16
+R11
+R12
+r1
+!s85 0
+31
+R13
+!s107 D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Manager.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Manager.sv|
+!i113 0
+R14
+R15
+n@manager
+vMUX
+2D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/MUX.sv
+R8
+R9
+!i10b 1
+!s100 64nlKVK4]c:PHT]=Kf4T^0
+IcLMTzi7FaRZ`k:Ob>6R`S3
+S1
+R10
+w1797919858
+8D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/MUX.sv
+FD:/Vi_Mach/PROJECT/AHB-Protocol/rtl/MUX.sv
+!i122 51
+L0 1 102
+R11
+R12
+r1
+!s85 0
+31
+R21
+!s107 D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/MUX.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/MUX.sv|
+!i113 0
+R14
+R15
+n@m@u@x
+vSub_Def
+2D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Sub_Def.sv
+R8
+R9
+!i10b 1
+!s100 4o=B]=@::gOi4K3B^:;P90
+I1=lW2OdXL7gn3dBBJ4B4o1
+S1
+R10
+w1797994499
+8D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Sub_Def.sv
+FD:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Sub_Def.sv
+!i122 52
+L0 1 93
+R11
+R12
+r1
+!s85 0
+31
+R21
+!s107 D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Sub_Def.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Sub_Def.sv|
+!i113 0
+R14
+R15
+n@sub_@def
+vTB_Manager
+2D:/Vi_Mach/PROJECT/AHB-Protocol/tb/TB_Manager.sv
+R8
+!s110 1798681778
+!i10b 1
+!s100 7_ZC`P0A?R5j1_8SRGNPd1
+I>k0i>m>612bQSeJ5k1X7B1
+S1
+R10
+w1798681586
+8D:/Vi_Mach/PROJECT/AHB-Protocol/tb/TB_Manager.sv
+FD:/Vi_Mach/PROJECT/AHB-Protocol/tb/TB_Manager.sv
+!i122 55
+L0 3 321
+R11
+R12
+r1
+!s85 0
+31
+!s108 1798681778.000000
+!s107 D:/Vi_Mach/PROJECT/AHB-Protocol/tb/TB_Manager.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Vi_Mach/PROJECT/AHB-Protocol/tb/TB_Manager.sv|
+!i113 0
+R14
+R15
+n@t@b_@manager
+vtb_Top_AHB
+R17
+R8
+R9
+!i10b 1
+!s100 lV1z[LaWjAR^KQcSzDO`o1
+Ie53jRhiEUo]?0MQlfzNCE3
+S1
+R10
+R18
+R19
+R20
+!i122 54
+L0 112 477
+R11
+R12
+r1
+!s85 0
+31
+R21
+R22
+R23
+!i113 0
+R14
+R15
+ntb_@top_@a@h@b
+vTop_AHB
+2Manager.sv|Address_Decoder.sv|MUX.sv|Sub_Def.sv|AHB_TOP.sv
+R8
+!s110 1798005636
+!i10b 1
+!s100 FOejQ9I[8dQHDWN0BfN^D1
+IKGIQZfO`7=ClIV]PHbm?42
+S1
+R10
+w1798005187
+8AHB_TOP.sv
+FAHB_TOP.sv
+!i122 37
+R24
+R11
+R12
+r1
+!s85 0
+31
+!s108 1798005636.000000
+!s107 AHB_TOP.sv|Sub_Def.sv|MUX.sv|Address_Decoder.sv|Manager.sv|
+!s90 -reportprogress|300|-sv|-lint|Manager.sv|Address_Decoder.sv|MUX.sv|Sub_Def.sv|AHB_TOP.sv|
+!i113 0
+o-sv -lint -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R15
+n@top_@a@h@b
+TTop_AHB_opt
+!i145 1
+!i144 0
+!s110 1798005712
+VC4zc;3^4C5CXiO78W2n3<0
+04 7 4 work Top_AHB fast 0
+R1
+R3
+R4
+!s124 OEM10U5 
+R5
+o+acc
+R6
+n@top_@a@h@b_opt
+R7
+R2

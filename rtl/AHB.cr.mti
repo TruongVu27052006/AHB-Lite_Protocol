@@ -1,0 +1,49 @@
+D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/MUX.sv {1 {vlog -work work -vopt -sv -stats=none D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/MUX.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB.mpf' is used as the ini file.
+-- Compiling module MUX
+
+Top level modules:
+	MUX
+
+} {} {}} D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Manager.sv {1 {vlog -work work -vopt -sv -stats=none D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Manager.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB.mpf' is used as the ini file.
+-- Compiling module Manager
+
+Top level modules:
+	Manager
+
+} {} {}} D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Address_Decoder.sv {1 {vlog -work work -vopt -sv -stats=none D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Address_Decoder.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB.mpf' is used as the ini file.
+-- Compiling module Address_Decoder
+
+Top level modules:
+	Address_Decoder
+
+} {} {}} D:/Vi_Mach/PROJECT/AHB-Protocol/tb/TB_Manager.sv {1 {vlog -work work -vopt -sv -stats=none D:/Vi_Mach/PROJECT/AHB-Protocol/tb/TB_Manager.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB.mpf' is used as the ini file.
+-- Compiling module TB_Manager
+
+Top level modules:
+	TB_Manager
+
+} {} {}} D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Sub_Def.sv {1 {vlog -work work -vopt -sv -stats=none D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/Sub_Def.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB.mpf' is used as the ini file.
+-- Compiling module Sub_Def
+
+Top level modules:
+	Sub_Def
+
+} {} {}} D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB_TOP.sv {1 {vlog -work work -vopt -sv -stats=none D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB_TOP.sv
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'D:/Vi_Mach/PROJECT/AHB-Protocol/rtl/AHB.mpf' is used as the ini file.
+-- Compiling module AHB_TOP
+
+Top level modules:
+	AHB_TOP
+
+} {} {}}
