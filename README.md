@@ -8,7 +8,7 @@
 
 ### 📂 Directory Structure
 
-* `SRC/` : Contains SystemVerilog RTL source code (`Top_AHB.sv`, `Manager.sv`, `Address_Decoder.sv`, `MUX.sv`, `Sub_Def.sv`) and the Testbench environment (`TB_Manager.sv`, `AHB_TOP_TB.sv`).
+* `SRC/` : Contains SystemVerilog RTL source code (`AHB_TOP.sv`, `Manager.sv`, `Address_Decoder.sv`, `MUX.sv`, `Sub_Def.sv`) and the Testbench environment (`TB_Manager.sv`, `AHB_TOP_TB.sv`).
 * `REPORT/` : Contains detailed project documentation, architectural block diagrams, and waveform results.
 
 ### 📖 Documentation
